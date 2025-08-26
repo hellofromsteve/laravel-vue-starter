@@ -30,7 +30,7 @@ createInertiaApp({
         // delay: 250,
 
         // The color of the progress bar...
-        color: 'blue',
+        color: 'green',
 
         // Whether to include the default NProgress styles...
         includeCSS: true,

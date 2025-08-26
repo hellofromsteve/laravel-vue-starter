@@ -1,8 +1,3 @@
-<p align="center">
-  <a href="https://laravel.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo">
-  </a>
-</p>
 
 # Laravel Vue Starter (with Inertia.js)
 
@@ -14,7 +9,7 @@ This repo gives you a barebones but production-ready starting point with essenti
 
 ## Features
 
-- 🚀 **Laravel 11** backend with [Inertia.js](https://inertiajs.com/) + [Vue 3](https://vuejs.org/) frontend
+- 🚀 **Laravel 12** backend with [Inertia.js](https://inertiajs.com/) + [Vue 3](https://vuejs.org/) frontend
 - 🎨 [Tailwind CSS](https://tailwindcss.com) included for styling
 - 🔗 [Tighten Co. Ziggy Routes](https://github.com/tighten/ziggy) pre-installed for route names in Vue
 - 🌐 Global Vue components already registered in `app.js`:
